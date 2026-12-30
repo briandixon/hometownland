@@ -279,6 +279,8 @@ blank is named on screen so you can fill it by hand.
 **Template** at the top picks the document:
 
 - **Sales Contract to Purchase Real Estate** — Hometown Land buys from an owner.
+  The buyer starts as Hometown Land, LLC and can be changed on any contract
+  (batch column **Contract Buyer**; empty means Hometown Land, LLC).
 - **Sales Agreement** — Hometown Land sells to a buyer. A reference fills the
   county, state, APN and acreage. The purchase price and closing date are left
   for you on purpose: the mailer files hold what the *owner* was offered. The
