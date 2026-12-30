@@ -276,6 +276,22 @@ the mailer file. Nothing needs uploading. If a reference was mailed more than
 once, the newest file wins, the same as on the card. Anything the file leaves
 blank is named on screen so you can fill it by hand.
 
+**Template** at the top picks the document:
+
+- **Sales Contract to Purchase Real Estate** — Hometown Land buys from an owner.
+  The buyer starts as Hometown Land, LLC and can be changed on any contract
+  (batch column **Contract Buyer**; empty means Hometown Land, LLC).
+- **Sales Agreement** — Hometown Land sells to a buyer. A reference fills the
+  county, state, APN and acreage. The purchase price and closing date are left
+  for you on purpose: the mailer files hold what the *owner* was offered. The
+  deposit starts at $499.00, who holds it is required, and buyer details are
+  optional (empty ones print as blank lines). Looking up a different reference
+  clears the price, dates and buyer so they never carry into the next deal.
+  A batch CSV uses the columns **Buyer Price** and **Buyer Closing Date**;
+  **Download sample CSV** gives the full layout.
+
+Switching templates keeps the reference and refills the form from it.
+
 Every card also has a **Sales contract** button that opens the builder with
 that record already filled in.
 
